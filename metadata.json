@@ -1,0 +1,6 @@
+{
+  "name": "SentinelVT",
+  "description": "Threat intelligence and artifact analysis console powered by the VirusTotal v3 API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
